@@ -16,3 +16,7 @@ INSERT INTO item (id_item, nome, ataque, defesa)
 VALUES (3, "Chapéu de Cowboy", 10, 25);
 INSERT INTO item (id_item, nome, ataque, defesa)
 VALUES (4, "Armadura Temmie", 20, 55);
+INSERT INTO item (id_item, nome, ataque, defesa)
+VALUES (5, "Band-aid velha", 0, 1);
+INSERT INTO item (id_item, nome, ataque, defesa)
+VALUES (6, "Graveto", 1, 0);
