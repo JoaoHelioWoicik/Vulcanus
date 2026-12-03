@@ -38,9 +38,8 @@ io.on('connection', (socket) => {
     socket.on('register', (data) => {
         // lalala i skip server side validation because im lazy
 
-        const results = sqlHandler.execute('addPlayer', {
-            name: data.name,
-        })
+        const results = sqlHandler.rawExecute("SELECT COUNT (personagens) FROM personagens;")
+        
     })
 
     socket.on('request-data', (token) => {
