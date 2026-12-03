@@ -50,6 +50,10 @@ async function execute(fileName, params = []) {
     return results
 }
 
+async function rawExecute(query) {
+    return await connection.execute(query);
+}
+
 async function preloadAll() {
     const files = await fs.readdir(SQL_DIR);
     await Promise.all(
@@ -58,4 +62,4 @@ async function preloadAll() {
 }
 
 preloadAll()
-module.exports = { execute, loadSql };
+module.exports = { execute, loadSql, rawExecute };
