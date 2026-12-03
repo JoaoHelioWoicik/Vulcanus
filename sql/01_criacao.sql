@@ -9,9 +9,11 @@ CREATE TABLE personagem (
 	id_personagem INTEGER PRIMARY KEY,
     nome VARCHAR(40) NOT NULL,
     vida INTEGER NOT NULL,
-    inventario INTEGER NOT NULL,
-    FOREIGN KEY (inventario) REFERENCES inventario(id_inventario),
+    id_inventario INTEGER NOT NULL,
+    FOREIGN KEY (id_inventario) REFERENCES inventario(id_inventario),
     love INTEGER NOT NULL,
+    posicao_x FLOAT NOT NULL,
+    posicao_y FLOAT NOT NULL,
     id_classe INTEGER,
     usos_restantes_de_poder INTEGER NOT NULL,
     FOREIGN KEY (id_classe) REFERENCES classe_personagem(id_classe)
